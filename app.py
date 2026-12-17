@@ -12,7 +12,7 @@ from pypdf import PdfReader
 # ----------------------------- Settings ------------------------------------
 PDF_NAME = "pakistan_food_table.pdf"      # put your PDF next to app.py
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"    # small model, low memory
-LLM_MODEL = "llama-3.1-8b-instant"        # free on Groq
+LLM_MODEL =  "openai/gpt-oss-120b"      # free on Groq
 CHUNK_SIZE = 800
 CHUNK_OVERLAP = 150
 TOP_K = 8
