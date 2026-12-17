@@ -1,1 +1,0 @@
-# food-composition-rag-application
